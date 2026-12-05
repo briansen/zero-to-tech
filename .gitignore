@@ -8,6 +8,11 @@ out/
 # production
 build/
 dist/
+backend/.venv/
+__pycache__/
+*.py[cod]
+first_json.py
+history.json
 
 # editor
 .vscode/*
@@ -17,3 +22,5 @@ dist/
 .DS_Store
 *.log
 .env*
+!.env.example
+backend/*.db
